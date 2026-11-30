@@ -5,7 +5,7 @@ import sys, os, json
 from PIL import Image, ImageOps
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-EXCLUDE = {"IMG_8868.jpg", "IMG_8914.jpg"}          # téměř duplicity
+EXCLUDE = {"IMG_8868.jpg", "IMG_8914.jpg", "IMG_8929.jpg"}  # duplicity + vyřazené
 ROTATE = {"IMG_8934.jpg": 21}                        # stupně proti směru hodinových ručiček
 # ořez: (x0, y0, šířka) jako podíl šířky obrázku; výška se dopočítá podle poměru stran
 CROP = {
